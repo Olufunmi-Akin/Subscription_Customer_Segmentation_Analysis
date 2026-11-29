@@ -127,4 +127,4 @@ GROUP BY Canceled;
 
 #### Conclusion
 
-This analysis equips F.M Services with a clear view of subscriber behavior, regional strengths, and retention opportunities—providing an actionable roadmap to reduce churn, optimize plan performance, and drive sustainable recurring revenue.
+This analysis equips F.M Services with a clear view of subscriber behavior, regional strengths, and retention opportunities, providing an actionable roadmap to reduce churn, optimize plan performance, and drive sustainable recurring revenue.
