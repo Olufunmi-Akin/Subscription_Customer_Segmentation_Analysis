@@ -42,7 +42,7 @@ The dataset was provided by the Service Department of F.M Services and includes:
 
 ##### B. SQL Queries
 
-sql
+```sql
 
 -- 1. Retrieve the total number of customers from each region
 SELECT Region, COUNT(CustomerID) AS TotalCustomers 
@@ -86,7 +86,9 @@ LIMIT 3;
 -- 8. Find the total number of active and canceled subscriptions
 SELECT Canceled, COUNT(CustomerID) AS TotalSubscriptions 
 FROM CapstoneCustomerData 
-GROUP BY Canceled;
+GROUP BY Canceled; ),
+
+```
 
 ##### C. Interactive Power BI Dashboard
 
