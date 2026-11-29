@@ -95,7 +95,7 @@ GROUP BY Canceled;
 * Visualizes subscription counts, regional trends, revenue breakdowns, and customer segmentation.
 * Includes interactive slicers for dynamic filtering by **Region**, **Subscription Type**, and **Subscription Status**.
 
-* **Subscription & Customer Breakdown Visuals**
+#### Subscription & Customer Breakdown Visuals
 
 ![image](https://github.com/user-attachments/assets/a6511cf2-70a6-4240-b8c1-d2bc5e3de409)
 
@@ -109,7 +109,7 @@ GROUP BY Canceled;
 
 ![image](https://github.com/user-attachments/assets/c17a6d8f-8bce-4827-b312-b31762f661f3)
 
-* **DASHBOARD HIGHLIGHT KEY VISUALS**
+#### DASHBOARD HIGHLIGHT KEY VISUALS
 
 ![image](https://github.com/user-attachments/assets/6134e805-12ad-498a-bc68-9fe0b611e0af)
 
