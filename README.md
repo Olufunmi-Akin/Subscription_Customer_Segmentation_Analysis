@@ -5,21 +5,21 @@
 ### Project Objective 
 The primary objective of this project is to analyze customer data from *F.M Services* to uncover insights into subscriber behavior, plan adoption, and regional trends. This analysis identifies key drivers of customer retention, subscription cancellations, and plan profitability to support data-driven strategies that enhance customer satisfaction and maximize recurring revenue.
 
-#### Data Source & Structure
+### Data Source & Structure
 The dataset was provided by the Service Department of F.M Services and includes: 
 
 * *Customer Identifiers & Demographics:* CustomerID, CustomerName, Region, Age Group
 * *Subscription Details:* SubscriptionType, SubscriptionStart, SubscriptionEnd, Canceled (Active vs. Canceled status)
 * *Financials:* Revenue associated with each subscription
   
-#### Tools Used
+### Tools Used
 
 * *Microsoft Excel:* Data cleaning, duplicate removal, and exploratory pivot table analysis  ([Download Cleaned Dataset](https://www.microsoft.com/en-ng/))
 * *SQL:* Cohort querying, tenure calculations, and segmentation aggregations
 * *Microsoft Power BI:* Interactive dashboard development with dynamic slicers
 * *GitHub:* Version control and portfolio documentation
 
-#### Key Business Goals
+### Key Business Goals
 
 * *Subscription Patterns:* Evaluated adoption across regions and subscription tiers to identify the most and least popular plans.
 * *Customer Retention & Churn:* Investigated subscription cancellation rates to pinpoint high-risk segments.
@@ -27,20 +27,20 @@ The dataset was provided by the Service Department of F.M Services and includes:
 * *Revenue Performance:* Analyzed total revenue contribution by plan type and region to highlight top growth drivers.
 * *Regional Distribution:* Mapped active customer counts across regions to identify high-performing and underserved markets.
 
-#### Methodology
+### Methodology
 
 1. *Data Cleaning & Preparation:* Removed duplicate records and standardized date and status fields in Excel to ensure data accuracy.
 2. *Exploratory Data Analysis:* Built pivot tables in Excel and visual breakdowns in Power BI to uncover early trends across plans and regions.
 3. *SQL Analysis:* Executed targeted SQL queries to measure churn windows, customer tenure, and regional revenue performance.
 
-#### Key Deliverables
+### Key Deliverables
 
-##### A. Excel Exploratory Reports ([Download Pivot Table Report](https://onedrive.live.com/personal/281b96814f584b5c/_layouts/15/doc.aspx?resid=845e85eb-85f5-409c-a830-3496c8d93a31&cid=281b96814f584b5c&wdOrigin=MARKETING.FREE.GO-TO-EXCEL%2CAPPHOME-WEB.FILEBROWSER.RECENT&wdPreviousSession=c3b51228-c0e6-46b7-af95-0618f2293007&wdPreviousSessionSrc=AppHomeWeb&ct=1730741765374))
+#### A. Excel Exploratory Reports ([Download Pivot Table Report](https://onedrive.live.com/personal/281b96814f584b5c/_layouts/15/doc.aspx?resid=845e85eb-85f5-409c-a830-3496c8d93a31&cid=281b96814f584b5c&wdOrigin=MARKETING.FREE.GO-TO-EXCEL%2CAPPHOME-WEB.FILEBROWSER.RECENT&wdPreviousSession=c3b51228-c0e6-46b7-af95-0618f2293007&wdPreviousSessionSrc=AppHomeWeb&ct=1730741765374))
 * Subscription adoption patterns across tiers and regions
 * Average subscription duration and customer lifetime value (CLV) estimation
 * Churn breakdown and regional performance summaries
 
-##### B. SQL Queries
+#### B. SQL Queries
 
 ```sql
 
@@ -90,7 +90,7 @@ GROUP BY Canceled;
 
 ```
 
-##### C. Interactive Power BI Dashboard
+#### C. Interactive Power BI Dashboard
 
 * Visualizes subscription counts, regional trends, revenue breakdowns, and customer segmentation.
 * Includes interactive slicers for dynamic filtering by *Region, **Subscription Type, and **Subscription Status*.
@@ -111,7 +111,7 @@ GROUP BY Canceled;
 
 ![image](https://github.com/user-attachments/assets/6134e805-12ad-498a-bc68-9fe0b611e0af)
 
-#### Key Findings
+### Key Findings
 
 * *Subscription Patterns:* The *Basic* subscription tier is the most popular plan, reflecting strong customer preference and entry-level appeal.
 * *Subscription Duration:* The average subscription tenure is *365.35 days (~1 year)*, demonstrating solid baseline customer loyalty rather than immediate short-term drop-off.
