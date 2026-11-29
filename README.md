@@ -1,6 +1,6 @@
 # Customer Segmentation & Subscription Analysis: F.M Services
 
-*Tools Used:* Microsoft Excel • SQL • Microsoft Power BI • GitHub 
+**Tools Used:** Microsoft Excel • SQL • Microsoft Power BI • GitHub 
 
 ### Project Objective 
 The primary objective of this project is to analyze customer data from *F.M Services* to uncover insights into subscriber behavior, plan adoption, and regional trends. This analysis identifies key drivers of customer retention, subscription cancellations, and plan profitability to support data-driven strategies that enhance customer satisfaction and maximize recurring revenue.
