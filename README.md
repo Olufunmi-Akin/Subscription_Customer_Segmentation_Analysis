@@ -14,7 +14,7 @@ The dataset was provided by the Service Department of F.M Services and includes:
   
 #### Tools Used
 
-* *Microsoft Excel:* Data cleaning, duplicate removal, and exploratory pivot table analysis  [Download Cleaned Dataset](https://www.microsoft.com/en-ng/)
+* *Microsoft Excel:* Data cleaning, duplicate removal, and exploratory pivot table analysis  [Download Cleaned Dataset](https://www.microsoft.com/en-ng/))
 * *SQL:* Cohort querying, tenure calculations, and segmentation aggregations
 * *Microsoft Power BI:* Interactive dashboard development with dynamic slicers
 * *GitHub:* Version control and portfolio documentation
@@ -35,7 +35,7 @@ The dataset was provided by the Service Department of F.M Services and includes:
 
 #### Key Deliverables
 
-##### A. Excel Exploratory Reports ([Download Pivot Table Report](https://onedrive.live.com/personal/281b96814f584b5c/_layouts/15/doc.aspx?resid=845e85eb-85f5-409c-a830-3496c8d93a31&cid=281b96814f584b5c&wdOrigin=MARKETING.FREE.GO-TO-EXCEL%2CAPPHOME-WEB.FILEBROWSER.RECENT&wdPreviousSession=c3b51228-c0e6-46b7-af95-0618f2293007&wdPreviousSessionSrc=AppHomeWeb&ct=1730741765374)
+##### A. Excel Exploratory Reports ([Download Pivot Table Report](https://onedrive.live.com/personal/281b96814f584b5c/_layouts/15/doc.aspx?resid=845e85eb-85f5-409c-a830-3496c8d93a31&cid=281b96814f584b5c&wdOrigin=MARKETING.FREE.GO-TO-EXCEL%2CAPPHOME-WEB.FILEBROWSER.RECENT&wdPreviousSession=c3b51228-c0e6-46b7-af95-0618f2293007&wdPreviousSessionSrc=AppHomeWeb&ct=1730741765374))
 * Subscription adoption patterns across tiers and regions
 * Average subscription duration and customer lifetime value (CLV) estimation
 * Churn breakdown and regional performance summaries
