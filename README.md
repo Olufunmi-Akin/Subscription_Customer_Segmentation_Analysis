@@ -1,4 +1,4 @@
-### Customer Segmentation & Subscription Analysis: F.M Services
+# Customer Segmentation & Subscription Analysis: F.M Services
 
 *Tools Used:* Microsoft Excel • SQL • Microsoft Power BI • GitHub 
 
