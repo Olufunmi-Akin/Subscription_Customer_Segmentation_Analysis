@@ -11,6 +11,7 @@ The dataset was provided by the Service Department of F.M Services and includes:
 * *Financials:* Revenue associated with each subscription
   
  Tools Used
+
 *Microsoft Excel:* Data cleaning, duplicate removal, and exploratory pivot table analysis  [Download Here](https://www.microsoft.com/en-ng/)
 * *SQL:* Cohort querying, tenure calculations, and segmentation aggregations
 * *Microsoft Power BI:* Interactive dashboard development with dynamic slicers
