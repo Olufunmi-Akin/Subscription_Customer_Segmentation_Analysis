@@ -1,4 +1,4 @@
-#### Customer Segmentation & Subscription Analysis: F.M Services
+### Customer Segmentation & Subscription Analysis: F.M Services
 
 *Tools Used:* Microsoft Excel • SQL • Microsoft Power BI • GitHub 
 
@@ -12,7 +12,7 @@ The dataset was provided by the Service Department of F.M Services and includes:
 * *Subscription Details:* SubscriptionType, SubscriptionStart, SubscriptionEnd, Canceled (Active vs. Canceled status)
 * *Financials:* Revenue associated with each subscription
   
- ### Tools Used
+#### Tools Used
 
 * *Microsoft Excel:* Data cleaning, duplicate removal, and exploratory pivot table analysis  [Download Cleaned Dataset](https://www.microsoft.com/en-ng/)
 * *SQL:* Cohort querying, tenure calculations, and segmentation aggregations
