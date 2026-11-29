@@ -86,7 +86,7 @@ LIMIT 3;
 -- 8. Find the total number of active and canceled subscriptions
 SELECT Canceled, COUNT(CustomerID) AS TotalSubscriptions 
 FROM CapstoneCustomerData 
-GROUP BY Canceled; ),
+GROUP BY Canceled; 
 
 ```
 
