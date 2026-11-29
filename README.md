@@ -1,6 +1,4 @@
-# CAPSTONE_PROJECT 2
-
-### Project Title : : Customer Segmentation for a Subscription Service. (F.M Services)
+# Customer Segmentation & Subscription Analysis: F.M Services
 
 ### Project Objective 
 The primary objective of this project is to analyze the CustomerData to gain insights into customer behavior, subscription patterns, and regional trends. This analysis aims to identify key factors influencing customer retention, subscription cancellations, and the overall effectiveness of different subscription types. The findings will support strategic decision-making to enhance customer satisfaction and maximize revenue.
@@ -22,23 +20,11 @@ The CustomerData includes detailed information on:
 - Revenue associated with each subscription
 
 ### Key Goals
-1. Understand Subscription Patterns:
-- Analyze how subscription patterns vary by region and subscription type.
-- Identify the most and least popular subscription types.
-
-2. Customer Retention:
-- Investigate the rate of subscription cancellations.
-
-3. Subscription Duration Analysis:
-- Calculate the average subscription duration to assess customer loyalty and satisfaction.
-
-4. Revenue Insights:
-- Calculate total revenue by subscription type and region.
-- Identify which subscription types and regions contribute most to the overall revenue.
-
-5. Regional Analysis:
-- Determine which regions have the highest and lowest customer counts.
-
+* *Subscription Patterns:* Evaluated adoption across regions and subscription tiers to identify the most and least popular plans.
+* *Customer Retention & Churn:* Investigated subscription cancellation rates to pinpoint high-risk segments.
+* *Subscription Duration:* Calculated average subscriber tenure to measure customer loyalty and satisfaction.
+* *Revenue Performance:* Analyzed total revenue contribution by plan type and region to highlight top growth drivers.
+* *Regional Distribution:* Mapped active customer counts across regions to identify high-performing and underserved markets.
 ### Methodology:
 1. Data Cleaning and Preparation:
 - Removed duplicates to ensure data accuracy.
