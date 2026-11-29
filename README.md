@@ -1,17 +1,21 @@
 # Customer Segmentation & Subscription Analysis: F.M Services
 
 ### Project Objective 
-The primary objective of this project is to analyze the CustomerData to gain insights into customer behavior, subscription patterns, and regional trends. This analysis aims to identify key factors influencing customer retention, subscription cancellations, and the overall effectiveness of different subscription types. The findings will support strategic decision-making to enhance customer satisfaction and maximize revenue.
+The primary objective of this project is to analyze customer data from *F.M Services* to uncover insights into subscriber behavior, plan adoption, and regional trends. This analysis identifies key drivers of customer retention, subscription cancellations, and plan profitability to support data-driven strategies that enhance customer satisfaction and maximize recurring revenue.
 
 ### Data Sources
-The dataset was derived from  Customer Data provided from the Service Department of F.M Service. The Data given is a table that have an array of columns like customer ID, Customer Name, Region, SubscriptionStart, SubscriptionEnd, Canceled and Revenue.
+The dataset was provided by the Service Department of F.M Services and includes: 
 
+* *Customer Identifiers & Demographics:* CustomerID, CustomerName, Region, Age Group
+* *Subscription Details:* SubscriptionType, SubscriptionStart, SubscriptionEnd, Canceled (Active vs. Canceled status)
+* *Financials:* Revenue associated with each subscription
+  
  Tools Used
-- Microsoft Excel for Data cleaning and analysis  [Download Here](https://www.microsoft.com/en-ng/)
-- Structured Query Language(SQL) for quering of the Data
-- Microsoft PowerBI for visualization
-- Github for portfolio building
-
+*Microsoft Excel:* Data cleaning, duplicate removal, and exploratory pivot table analysis  [Download Here](https://www.microsoft.com/en-ng/)
+* *SQL:* Cohort querying, tenure calculations, and segmentation aggregations
+* *Microsoft Power BI:* Interactive dashboard development with dynamic slicers
+* *GitHub:* Version control and portfolio documentation
+  
 ### Data Description
 The CustomerData includes detailed information on:
 - Customer demographics (e.g., region, age group)
