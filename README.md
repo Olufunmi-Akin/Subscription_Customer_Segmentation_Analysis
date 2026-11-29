@@ -93,7 +93,7 @@ GROUP BY Canceled;
 #### C. Interactive Power BI Dashboard
 
 * Visualizes subscription counts, regional trends, revenue breakdowns, and customer segmentation.
-* Includes interactive slicers for dynamic filtering by *Region*, *Subscription Type*, and *Subscription Status*.
+* Includes interactive slicers for dynamic filtering by **Region**, **Subscription Type**, and **Subscription Status**.
 
 ![image](https://github.com/user-attachments/assets/a6511cf2-70a6-4240-b8c1-d2bc5e3de409)
 
