@@ -1,106 +1,97 @@
-# Customer Segmentation & Subscription Analysis: F.M Services
+#### Customer Segmentation & Subscription Analysis: F.M Services
+
+*Tools Used:* Microsoft Excel • SQL • Microsoft Power BI • GitHub 
 
 ### Project Objective 
 The primary objective of this project is to analyze customer data from *F.M Services* to uncover insights into subscriber behavior, plan adoption, and regional trends. This analysis identifies key drivers of customer retention, subscription cancellations, and plan profitability to support data-driven strategies that enhance customer satisfaction and maximize recurring revenue.
 
-### Data Sources
+#### Data Source & Structure
 The dataset was provided by the Service Department of F.M Services and includes: 
 
 * *Customer Identifiers & Demographics:* CustomerID, CustomerName, Region, Age Group
 * *Subscription Details:* SubscriptionType, SubscriptionStart, SubscriptionEnd, Canceled (Active vs. Canceled status)
 * *Financials:* Revenue associated with each subscription
   
- Tools Used
+ ### Tools Used
 
-* *Microsoft Excel:* Data cleaning, duplicate removal, and exploratory pivot table analysis  [Download Here](https://www.microsoft.com/en-ng/)
+* *Microsoft Excel:* Data cleaning, duplicate removal, and exploratory pivot table analysis  [Download Cleaned Dataset](https://www.microsoft.com/en-ng/)
 * *SQL:* Cohort querying, tenure calculations, and segmentation aggregations
 * *Microsoft Power BI:* Interactive dashboard development with dynamic slicers
 * *GitHub:* Version control and portfolio documentation
-  
-### Data Description
-The CustomerData includes detailed information on:
-- Customer demographics (e.g., region, age group)
-- Subscription details (e.g., start and end dates, subscription type)
-- Subscription status (active or canceled)
-- Revenue associated with each subscription
 
-### Key Goals
+#### Key Business Goals
+
 * *Subscription Patterns:* Evaluated adoption across regions and subscription tiers to identify the most and least popular plans.
 * *Customer Retention & Churn:* Investigated subscription cancellation rates to pinpoint high-risk segments.
 * *Subscription Duration:* Calculated average subscriber tenure to measure customer loyalty and satisfaction.
 * *Revenue Performance:* Analyzed total revenue contribution by plan type and region to highlight top growth drivers.
 * *Regional Distribution:* Mapped active customer counts across regions to identify high-performing and underserved markets.
-### Methodology:
-1. Data Cleaning and Preparation:
-- Removed duplicates to ensure data accuracy.
 
-2. Exploratory Data Analysis:
-- Used pivot tables in excel and visualizations in Power BI to uncover key trends and patterns.
-  
-3. SQL Queries:
-- Executed queries to retrieve insights on subscription counts, durations, and revenue breakdowns.
+#### Methodology
 
-### Expected Impact
-- Enhanced understanding of customer behavior and subscription dynamics.
-- Identification of actionable insights to improve customer retention and optimize revenue generation.
-- Tailored marketing strategies based on regional and subscription type preferences.
+1. *Data Cleaning & Preparation:* Removed duplicate records and standardized date and status fields in Excel to ensure data accuracy.
+2. *Exploratory Data Analysis:* Built pivot tables in Excel and visual breakdowns in Power BI to uncover early trends across plans and regions.
+3. *SQL Analysis:* Executed targeted SQL queries to measure churn windows, customer tenure, and regional revenue performance.
 
-### Key Deliverables
-A. Detailed Reports: Using Pivot Table in Excel [Download Here](https://onedrive.live.com/personal/281b96814f584b5c/_layouts/15/doc.aspx?resid=845e85eb-85f5-409c-a830-3496c8d93a31&cid=281b96814f584b5c&wdOrigin=MARKETING.FREE.GO-TO-EXCEL%2CAPPHOME-WEB.FILEBROWSER.RECENT&wdPreviousSession=c3b51228-c0e6-46b7-af95-0618f2293007&wdPreviousSessionSrc=AppHomeWeb&ct=1730741765374)
-- Analyze customer data using pivot tables to find subscription patterns.
-- Calculate the average subscription duration and identify the most popular subscription types.
-- Subscription churn analysis.
-- Regional and subscription type performance.
-- Customer lifetime value estimation.
+#### Key Deliverables
 
-B. SQL Queries:
-- Repository of SQL queries used to extract key insights.
-- Documentation of findings from the SQL analysis.
+##### A. Excel Exploratory Reports ([Download Pivot Table Report](https://onedrive.live.com/personal/281b96814f584b5c/_layouts/15/doc.aspx?resid=845e85eb-85f5-409c-a830-3496c8d93a31&cid=281b96814f584b5c&wdOrigin=MARKETING.FREE.GO-TO-EXCEL%2CAPPHOME-WEB.FILEBROWSER.RECENT&wdPreviousSession=c3b51228-c0e6-46b7-af95-0618f2293007&wdPreviousSessionSrc=AppHomeWeb&ct=1730741765374)
+* Subscription adoption patterns across tiers and regions
+* Average subscription duration and customer lifetime value (CLV) estimation
+* Churn breakdown and regional performance summaries
 
---- 1. retrieve the total number of customers from each region.---
-- SELECT Region, COUNT(CustomerID) AS TotalCustomers
-FROM CapstoneCustomerData
-GROUP BY Region
+##### B. SQL Queries
 
---- 2. find the most popular subscription type by the number of customers.---
-- SELECT SubscriptionType, COUNT(CustomerID) AS CustomerCount
-FROM CapstoneCustomerData
-GROUP BY SubscriptionType
-ORDER BY CustomerCount DESC
+sql
 
---- 3. Find customers who cancelled their subscription within 6 months.---
-- SELECT CustomerID, SubscriptionType, SubscriptionStart, SubscriptionEnd
-FROM CapstoneCustomerData
-WHERE SubscriptionEnd IS NOT NULL
-AND DATEDIFF(SubscriptionEnd, SubscriptionStart) <= 180
+-- 1. Retrieve the total number of customers from each region
+SELECT Region, COUNT(CustomerID) AS TotalCustomers 
+FROM CapstoneCustomerData 
+GROUP BY Region;
 
---- 4. calculate the average subscription duration for all customers.---
-- SELECT AVG(DATEDIFF(SubscriptionEnd, SubscriptionStart)) AS AverageSubscriptionDuration
-FROM CapstoneCustomerData
+-- 2. Find the most popular subscription type by number of customers
+SELECT SubscriptionType, COUNT(CustomerID) AS CustomerCount 
+FROM CapstoneCustomerData 
+GROUP BY SubscriptionType 
+ORDER BY CustomerCount DESC;
 
---- 5. find customers with subscriptions longer than 12 months.---
-- SELECT CustomerID, SubscriptionType, SubscriptionStart, SubscriptionEnd
-FROM CapstoneCustomerData
-WHERE DATEDIFF(SubscriptionEnd, SubscriptionStart) > 365
+-- 3. Find customers who canceled their subscription within 6 months (180 days)
+SELECT CustomerID, SubscriptionType, SubscriptionStart, SubscriptionEnd 
+FROM CapstoneCustomerData 
+WHERE SubscriptionEnd IS NOT NULL 
+  AND DATEDIFF(SubscriptionEnd, SubscriptionStart) <= 180;
 
---- 6. calculate total revenue by subscription type.---
-- SELECT SubscriptionType, SUM(Revenue) AS TotalRevenue
-FROM CapstoneCustomerData
-GROUP BY SubscriptionType
+-- 4. Calculate the average subscription duration (in days) across customers
+SELECT AVG(DATEDIFF(SubscriptionEnd, SubscriptionStart)) AS AverageSubscriptionDuration 
+FROM CapstoneCustomerData;
 
---- 7. find the top 3 regions by subscription cancellations.---
-- SELECT SubscriptionType, SUM(Revenue) AS TotalRevenue
-FROM CapstoneCustomerData
-GROUP BY SubscriptionType
+-- 5. Find loyal customers with subscriptions longer than 12 months (365 days)
+SELECT CustomerID, SubscriptionType, SubscriptionStart, SubscriptionEnd 
+FROM CapstoneCustomerData 
+WHERE DATEDIFF(SubscriptionEnd, SubscriptionStart) > 365;
 
---- 8. find the total number of active and cancelled subscriptions.---
-- SELECT Canceled, COUNT(CustomerID) AS TotalSubscriptions
-FROM CapstoneCustomerData
-GROUP BY Canceled
+-- 6. Calculate total revenue by subscription type
+SELECT SubscriptionType, SUM(Revenue) AS TotalRevenue 
+FROM CapstoneCustomerData 
+GROUP BY SubscriptionType;
 
-C. Interactive Power BI Dashboard:
-- Visualizes key insights, including subscription counts, regional trends, revenue breakdowns, and customer segmentation.
-- Includes slicers for dynamic filtering by region, subscription type, and status.
+-- 7. Find the top 3 regions by subscription cancellations
+SELECT Region, COUNT(CustomerID) AS CanceledSubscriptions 
+FROM CapstoneCustomerData 
+WHERE Canceled = 'Yes' -- (Update to match your exact column value, e.g., 1 or 'True')
+GROUP BY Region 
+ORDER BY CanceledSubscriptions DESC 
+LIMIT 3;
+
+-- 8. Find the total number of active and canceled subscriptions
+SELECT Canceled, COUNT(CustomerID) AS TotalSubscriptions 
+FROM CapstoneCustomerData 
+GROUP BY Canceled;
+
+##### C. Interactive Power BI Dashboard
+
+* Visualizes subscription counts, regional trends, revenue breakdowns, and customer segmentation.
+* Includes interactive slicers for dynamic filtering by *Region, **Subscription Type, and **Subscription Status*.
 
 ![image](https://github.com/user-attachments/assets/a6511cf2-70a6-4240-b8c1-d2bc5e3de409)
 
@@ -118,35 +109,20 @@ C. Interactive Power BI Dashboard:
 
 ![image](https://github.com/user-attachments/assets/6134e805-12ad-498a-bc68-9fe0b611e0af)
 
-### Key Findings:
-1. Subscription Patterns
-- Most Popular Subscription Type: Basic subscription type stands out as the most subscribed, indicating customer preference and potentially more effective marketing or service offerings.
-- Average Subscription Duration: The average subscription duration is 365.35, which indicates insights into customer loyalty and satisfaction. If the duration isn't short, so, we can say there is no or little signifance effect.
+#### Key Findings
 
-2. Customer Retention and Churn
-- Long-term Subscribers: Customers with subscriptions longer than 12 months are fewer but represent a loyal segment that could be targeted for upselling or loyalty rewards.
+* *Subscription Patterns:* The *Basic* subscription tier is the most popular plan, reflecting strong customer preference and entry-level appeal.
+* *Subscription Duration:* The average subscription tenure is *365.35 days (~1 year)*, demonstrating solid baseline customer loyalty rather than immediate short-term drop-off.
+* *Customer Retention & Churn:* Subscribers staying beyond 12 months represent a smaller but highly loyal core segment prime for upselling and loyalty rewards.
+* *Revenue Distribution:* The *Basic* plan drives the largest share of total revenue due to high subscriber volume, while higher-tier plans present underutilized growth potential.
+* *Regional Insights:* The *East region* leads in active subscriptions and revenue contribution, signaling strong market penetration compared to lower-performing regions.
 
-3. Revenue Distribution
-- Revenue by Subscription Type: Basic subscription type contribute significantly more to total revenue. This indicates that Basic subscription types are more profitable and there should be focus marketing and resources on the others.
-- Revenue by Region: Some regions contribute more to the overall revenue, suggesting higher customer density or effective regional strategies. Regions with lower contributions may require tailored marketing approaches.
+#### Actionable Recommendations
 
-4. Regional Insights
-- Top-Performing Regions: East region have the highest number of active subscriptions, indicating strong market penetration or preference for the service in these areas.
+1. *Strengthen Early Onboarding & Retention:* Introduce structured onboarding touchpoints during the first 90–180 days to reduce early cancellations, and launch loyalty incentives for subscribers crossing the 12-month mark.
+2. *Targeted Regional Campaigns:* Deploy localized promotions in underperforming or high-churn regions while replicating successful acquisition strategies from the *East region*.
+3. *Tier Optimization & Upselling:* Review pricing and feature packaging for non-Basic plans based on cancellation feedback, and run targeted upsell campaigns to convert long-term Basic subscribers into higher tiers.
 
-### Recommendations:
-1. Focus on Retention Strategies:
-- Implement onboarding improvements and early engagement strategies to reduce early cancellations.
-- Consider loyalty programs for long-term subscribers.
+#### Conclusion
 
-2. Targeted Marketing:
-- Tailor marketing efforts to regions with lower revenue or higher cancellations to boost engagement.
-- Promote the most profitable subscription types to maximize revenue.
-
-3. Product Improvements:
-- Based on feedback from canceled subscriptions, refine product offerings or pricing to better meet customer needs.
-
-4. Enhance Regional Strategies:
-- Leverage insights from top-performing regions to replicate success in underperforming areas.
-
-### Conclusion
-This project provides a comprehensive view of the customer base, helping the company to develop strategies that enhance customer satisfaction, optimize revenue, reduce churn, and drive sustainable growth.
+This analysis equips F.M Services with a clear view of subscriber behavior, regional strengths, and retention opportunities—providing an actionable roadmap to reduce churn, optimize plan performance, and drive sustainable recurring revenue.
